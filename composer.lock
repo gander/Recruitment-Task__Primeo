@@ -4002,16 +4002,16 @@
         },
         {
             "name": "spatie/laravel-query-builder",
-            "version": "7.3.10",
+            "version": "7.3.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/laravel-query-builder.git",
-                "reference": "dee20864308f99258e462ebcf9b6eec2a1aafbb8"
+                "reference": "d2b128cbebfa33d1414f21cb1df5c44c45c1a07b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/laravel-query-builder/zipball/dee20864308f99258e462ebcf9b6eec2a1aafbb8",
-                "reference": "dee20864308f99258e462ebcf9b6eec2a1aafbb8",
+                "url": "https://api.github.com/repos/spatie/laravel-query-builder/zipball/d2b128cbebfa33d1414f21cb1df5c44c45c1a07b",
+                "reference": "d2b128cbebfa33d1414f21cb1df5c44c45c1a07b",
                 "shasum": ""
             },
             "require": {
@@ -4072,8 +4072,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-12-03T10:08:34+00:00",
-            "published-time": "2026-12-03T10:08:54+00:00"
+            "time": "2026-12-15T11:09:04+00:00",
+            "published-time": "2026-12-15T11:09:32+00:00"
         },
         {
             "name": "symfony/clock",
@@ -8407,16 +8407,16 @@
         },
         {
             "name": "rector/rector",
-            "version": "2.9.5",
+            "version": "2.9.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rectorphp/rector.git",
-                "reference": "ae2faa542579ec7945a22272b4c6d17104bcb3da"
+                "reference": "5e5402839363b6deee8d0ced59f6d6f84ac524f5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rectorphp/rector/zipball/ae2faa542579ec7945a22272b4c6d17104bcb3da",
-                "reference": "ae2faa542579ec7945a22272b4c6d17104bcb3da",
+                "url": "https://api.github.com/repos/rectorphp/rector/zipball/5e5402839363b6deee8d0ced59f6d6f84ac524f5",
+                "reference": "5e5402839363b6deee8d0ced59f6d6f84ac524f5",
                 "shasum": ""
             },
             "require": {
@@ -8454,7 +8454,7 @@
             ],
             "support": {
                 "issues": "https://github.com/rectorphp/rector/issues",
-                "source": "https://github.com/rectorphp/rector/tree/2.9.5"
+                "source": "https://github.com/rectorphp/rector/tree/2.9.6"
             },
             "funding": [
                 {
@@ -8462,8 +8462,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-13T21:12:58+00:00",
-            "published-time": "2026-12-13T21:13:04+00:00"
+            "time": "2026-12-15T12:04:34+00:00",
+            "published-time": "2026-12-15T12:04:41+00:00"
         },
         {
             "name": "rector/swiss-knife",
